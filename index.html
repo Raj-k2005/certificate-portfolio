@@ -146,6 +146,51 @@
 
     .view:hover { text-decoration: underline; }
 
+    .resume-section {
+      margin-bottom: 42px;
+      padding: 28px;
+      border: 1px solid #46578a;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #1a2948, #121a2d);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .resume-section p {
+      color: var(--muted);
+      line-height: 1.65;
+      margin: 8px 0 0;
+    }
+
+    .resume-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .resume-button {
+      display: inline-block;
+      padding: 11px 17px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-size: .9rem;
+      font-weight: 700;
+      border: 1px solid #6578c5;
+      color: #eef2ff;
+      background: #25365f;
+    }
+
+    .resume-button.primary {
+      color: #0b1020;
+      background: #b6c2ff;
+      border-color: #b6c2ff;
+    }
+
+    .resume-button:hover { filter: brightness(1.1); }
+
     footer {
       border-top: 1px solid var(--line);
       padding: 24px 0 32px;
@@ -189,6 +234,18 @@
   </header>
 
   <main class="wrap">
+
+    <section class="resume-section" aria-label="Resume">
+      <div>
+        <div class="eyebrow">Career Profile</div>
+        <h2>My Resume</h2>
+        <p>Explore my education, technical skills, projects and achievements.</p>
+      </div>
+      <div class="resume-actions">
+        <a class="resume-button primary" href="basu2new.pdf" target="_blank" rel="noopener">View Resume ↗</a>
+        <a class="resume-button" href="basu2new.pdf" download="Basavaraj-Kalakoti-Resume.pdf">Download Resume ↓</a>
+      </div>
+    </section>
 
     <div class="section-head">
       <h2>Achievements & Certificates</h2>
